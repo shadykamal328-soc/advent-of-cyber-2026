@@ -1,0 +1,6 @@
+# private drafts and raw notes that may contain answers
+drafts/
+notes/
+*.tmp
+Thumbs.db
+desktop.ini
