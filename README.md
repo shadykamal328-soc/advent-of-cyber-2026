@@ -8,13 +8,15 @@ For every day I record what the attack or problem was, how I investigated it, wh
 
 ## Progress
 
+**5 / 24 rooms completed**
+
 | Day | Room | Track | Tools | ATT&CK | Report | Write-up |
 |----:|------|-------|-------|--------|--------|----------|
-| 01 | — | — | — | — | [report](days/day-01/README.md) | — |
-| 02 | — | — | — | — | [report](days/day-02/README.md) | — |
-| 03 | — | — | — | — | [report](days/day-03/README.md) | — |
-| 04 | — | — | — | — | [report](days/day-04/README.md) | — |
-| 05 | — | — | — | — | [report](days/day-05/README.md) | — |
+| 01 | [Who's Home?](https://tryhackme.com/room/useraccounts-aoc2026-cynuneio91) | 🔵 | Event Viewer, lusrmgr | T1136.001, T1098 | [report](days/day-01/README.md) | — |
+| 02 | [Key Under the Mat](https://tryhackme.com/room/passwordsecurity-aoc2026-vo0cxhha12) | 🔵 | PassSec | T1110.001, T1110.003 | [report](days/day-02/README.md) | — |
+| 03 | [Gone Phishing](https://tryhackme.com/room/phishing-aoc2026-o2380uhfet) | 🔵 | Mail analysis | T1566.002 | [report](days/day-03/README.md) | — |
+| 04 | [/home Alone](https://tryhackme.com/room/linuxcli-aoc2026-h0bct7wopg) | 🔵 | bash, systemctl | T1082 | [report](days/day-04/README.md) | — |
+| 05 | [Open House](https://tryhackme.com/room/osint-aoc2026-ux3m6ejgdy) | 🔵 | robots.txt, exiftool | T1594, T1589.002 | [report](days/day-05/README.md) | — |
 | 06 | — | — | — | — | — | — |
 | 07 | — | — | — | — | — | — |
 | 08 | — | — | — | — | — | — |
