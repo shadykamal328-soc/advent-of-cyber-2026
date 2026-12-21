@@ -8,7 +8,7 @@ For every day I record what the attack or problem was, how I investigated it, wh
 
 ## Progress
 
-**5 / 24 rooms completed**
+**8 / 24 reports published** (days 6–7 completed, write-ups in progress)
 
 | Day | Room | Track | Tools | ATT&CK | Report | Write-up |
 |----:|------|-------|-------|--------|--------|----------|
@@ -17,11 +17,11 @@ For every day I record what the attack or problem was, how I investigated it, wh
 | 03 | [Gone Phishing](https://tryhackme.com/room/phishing-aoc2026-o2380uhfet) | 🔵 | Mail analysis | T1566.002 | [report](days/day-03/README.md) | — |
 | 04 | [/home Alone](https://tryhackme.com/room/linuxcli-aoc2026-h0bct7wopg) | 🔵 | bash, systemctl | T1082 | [report](days/day-04/README.md) | — |
 | 05 | [Open House](https://tryhackme.com/room/osint-aoc2026-ux3m6ejgdy) | 🔵 | robots.txt, exiftool | T1594, T1589.002 | [report](days/day-05/README.md) | — |
-| 06 | — | — | — | — | — | — |
-| 07 | — | — | — | — | — | — |
-| 08 | — | — | — | — | — | — |
-| 09 | — | — | — | — | — | — |
-| 10 | — | — | — | — | — | — |
+| 06 | hLLM Alone | — | — | — | _write-up in progress_ | — |
+| 07 | Home (Page) Alone | — | — | — | _write-up in progress_ | — |
+| 08 | Behind Every Door | 🔴 | gobuster | T1595.003, T1552.001, T1190 | [report](days/day-08/README.md) | — |
+| 09 | Next Door Neighbour | 🔴 | Firefox | A01, CWE-639, T1190 | [report](days/day-09/README.md) | — |
+| 10 | Let Myself In | 🔴 | Firefox | A03, T1190 | [report](days/day-10/README.md) | — |
 | 11 | — | — | — | — | — | — |
 | 12 | — | — | — | — | — | — |
 | 13 | — | — | — | — | — | — |
