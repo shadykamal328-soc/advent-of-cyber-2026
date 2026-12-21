@@ -8,7 +8,7 @@ For every day I record what the attack or problem was, how I investigated it, wh
 
 ## Progress
 
-**8 / 24 reports published** (days 6–7 completed, write-ups in progress)
+**9 / 24 reports published** (day 6 completed, write-up in progress)
 
 | Day | Room | Track | Tools | ATT&CK | Report | Write-up |
 |----:|------|-------|-------|--------|--------|----------|
@@ -18,7 +18,7 @@ For every day I record what the attack or problem was, how I investigated it, wh
 | 04 | [/home Alone](https://tryhackme.com/room/linuxcli-aoc2026-h0bct7wopg) | 🔵 | bash, systemctl | T1082 | [report](days/day-04/README.md) | — |
 | 05 | [Open House](https://tryhackme.com/room/osint-aoc2026-ux3m6ejgdy) | 🔵 | robots.txt, exiftool | T1594, T1589.002 | [report](days/day-05/README.md) | — |
 | 06 | hLLM Alone | — | — | — | _write-up in progress_ | — |
-| 07 | Home (Page) Alone | — | — | — | _write-up in progress_ | — |
+| 07 | [Home (Page) Alone](https://tryhackme.com/room/webbasics-aoc2026-hap1rzb4an) | 🔵 | Firefox | T1566.002, T1056 | [report](days/day-07/README.md) | — |
 | 08 | Behind Every Door | 🔴 | gobuster | T1595.003, T1552.001, T1190 | [report](days/day-08/README.md) | — |
 | 09 | Next Door Neighbour | 🔴 | Firefox | A01, CWE-639, T1190 | [report](days/day-09/README.md) | — |
 | 10 | Let Myself In | 🔴 | Firefox | A03, T1190 | [report](days/day-10/README.md) | — |
@@ -38,6 +38,15 @@ For every day I record what the attack or problem was, how I investigated it, wh
 | 24 | — | — | — | — | — | — |
 
 **Track:** 🔵 Blue (detect, investigate, respond) · 🔴 Red (attack technique, written up from the defender's side)
+
+## Related rooms
+
+Standalone TryHackMe rooms I completed the same week to go deeper on the web-attack topics from Days 7–10:
+
+| Room | Topic | Report |
+|------|-------|--------|
+| [HTTP in Detail](https://tryhackme.com/room/httpindetail) | HTTP/HTTPS, methods, status codes for triage | [report](related-rooms/http-in-detail/README.md) |
+| [SQL Injection](https://tryhackme.com/room/sqlinjectionlm) | In-band + blind SQLi (union, boolean, time-based) | [report](related-rooms/sql-injection/README.md) |
 
 ## Repository layout
 
